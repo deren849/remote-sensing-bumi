@@ -26,7 +26,7 @@ Aplikasi web GIS interaktif untuk menampilkan citra satelit penginderaan jauh NA
 Buat file `.env` di root folder proyek frontend:
 
 ```env
-VITE_API_URL=[https://backend-remote-sensing.vercel.app](https://backend-remote-sensing.vercel.app)
+VITE_API_URL=https://backend-remote-sensing.vercel.app
 ```
 
 # english version
@@ -53,4 +53,4 @@ An interactive web GIS application for displaying NASA Worldview remote sensing 
 Create a `.env` file in the root directory of your frontend project:
 
 ```env
-VITE_API_URL=[https://backend-remote-sensing.vercel.app](https://backend-remote-sensing.vercel.app)
+VITE_API_URL=https://backend-remote-sensing.vercel.app
